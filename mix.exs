@@ -63,7 +63,6 @@ defmodule NotSoBadUsbFirmware.MixProject do
       {:nerves_system_rpi3, "~> 2.0", runtime: false, targets: :rpi3},
       {:nerves_system_rpi4, "~> 2.0", runtime: false, targets: :rpi4},
       {:nerves_system_rpi5, "~> 2.0", runtime: false, targets: :rpi5},
-      {:nerves_system_rp2040, ">= 0.0.0", runtime: false, targets: :rp2040}, # Versão brasileira herbert richards
       {:nerves_system_x86_64, "~> 1.24", runtime: false, targets: :x86_64}
     ]
   end
